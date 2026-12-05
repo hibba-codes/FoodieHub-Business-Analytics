@@ -1,0 +1,6 @@
+Payment_ID,Order_ID,Payment_Method,Payment_Status
+501,1001,Cash,Paid
+502,1002,Card,Paid
+503,1003,JazzCash,Pending
+504,1004,Cash,Paid
+505,1005,EasyPaisa,Paid
