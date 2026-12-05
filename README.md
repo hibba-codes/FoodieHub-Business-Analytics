@@ -27,8 +27,7 @@ The project focuses on analyzing customer orders, restaurant performance, food i
   
 ### Power BI Dashboard
 
-![FoodieHub Dashboard](https://github.com/hibba-codes/FoodieHub-Business-Analytics/raw/main/FoodieHub-Dashboard.png)
-
+![Dashboard](FoodieHub-Dashboard.png)
 ### Project Structure
 ```text
 FoodieHub/
