@@ -24,10 +24,7 @@ The project focuses on analyzing customer orders, restaurant performance, food i
 - Orders by City
 - Orders by Delivery Partner
 - Revenue by Payment Method
-  
-### Power BI Dashboard
 
-![Dashboard](FoodieHub-Dashboard.png)
 ### Project Structure
 ```text
 FoodieHub/
